@@ -1,90 +1,90 @@
 # Readable Settings
 
-Obsidian 플러그인으로 상태바에서 폰트 크기와 줄 길이를 빠르게 조정할 수 있습니다.
+An Obsidian plugin that allows you to quickly adjust font size and line length from the status bar.
 
-## 기능
+## Features
 
-- 📊 상태바에 현재 폰트 크기, 줄 길이, 줌 레벨 표시
-- 🎚️ 클릭하여 팝오버에서 슬라이더로 실시간 조정
-- 🔍 Zoom 기능으로 폰트 크기와 줄 길이를 비율대로 함께 조정 (커스터마이징 가능)
-- ⌨️ 키보드 단축키로 Zoom in/out 빠른 조정
-- 🔄 각 설정 항목마다 개별 복구 버튼으로 즉시 기본값으로 복구
-- 🔁 전체 기본값 복구 기능으로 한 번에 모든 설정을 초기화
-- ⚙️ 설정 탭에서 기본값 및 슬라이더 범위 조정 가능
+- 📊 Display current font size, line length, and zoom level in the status bar
+- 🎚️ Click to open a popover with sliders for real-time adjustment
+- 🔍 Zoom feature to adjust font size and line length proportionally (customizable)
+- ⌨️ Keyboard shortcuts for quick Zoom in/out adjustment
+- 🔄 Individual reset buttons for each setting to instantly restore default values
+- 🔁 Reset all settings to defaults with a single click
+- ⚙️ Customize default values and slider ranges in the settings tab
 
-## 설치 방법
+## Installation
 
-### 개발 모드 설치
+### Development Mode Installation
 
-1. 이 폴더를 Obsidian vault의 `.obsidian/plugins/` 디렉토리에 복사
-2. 터미널에서 플러그인 폴더로 이동:
+1. Copy this folder to your Obsidian vault's `.obsidian/plugins/` directory
+2. Navigate to the plugin folder in terminal:
    ```bash
    cd /path/to/your/vault/.obsidian/plugins/readable-settings
    ```
-3. 의존성 설치:
+3. Install dependencies:
    ```bash
    npm install
    ```
-4. 빌드:
+4. Build the plugin:
    ```bash
    npm run build
    ```
-5. Obsidian에서 플러그인 활성화
+5. Enable the plugin in Obsidian
 
-### 개발 중 자동 빌드
+### Auto-build During Development
 
 ```bash
 npm run dev
 ```
 
-이 명령어를 실행하면 파일 변경 시 자동으로 빌드됩니다.
+This command will automatically rebuild when files change.
 
-## 사용 방법
+## Usage
 
-1. 플러그인 활성화 후 하단 상태바에서 "📏 16px | 700px | 100%" 표시 확인
-   - Zoom 150%일 때: "📏 24px | 1050px | 150%" (실제 적용되는 값 표시)
-2. 클릭하면 팝오버가 나타남
-3. 슬라이더를 드래그하여 실시간으로 조정:
-   - **Zoom**: 폰트 크기와 줄 길이를 비율대로 함께 조정 (50%~200%)
-   - **Font Size**: 실제 화면에 표시되는 폰트 크기로 조정 (줄 길이 고정)
-   - **Line Length**: 실제 에디터 너비를 픽셀 단위로 직접 조정 (폰트 크기 고정)
-4. 각 슬라이더 우측의 🔄 버튼을 클릭하여 개별 값을 기본값으로 복구
-5. 팝오버 밖을 클릭하거나 ESC 키를 눌러 닫기
+1. After enabling the plugin, you'll see "📏 16px | 700px | 100%" in the bottom status bar
+   - At 150% Zoom: "📏 24px | 1050px | 150%" (shows actual applied values)
+2. Click to open the popover
+3. Drag the sliders for real-time adjustment:
+   - **Zoom**: Adjust font size and line length proportionally (50%~200%)
+   - **Font Size**: Adjust the actual displayed font size (line length remains fixed)
+   - **Line Length**: Directly adjust the editor width in pixels (font size remains fixed)
+4. Click the 🔄 button on the right side of each slider to reset individual values to defaults
+5. Close by clicking outside the popover or pressing ESC
 
-### 키보드 단축키
+### Keyboard Shortcuts
 
-Settings > Hotkeys에서 다음 명령에 단축키를 지정할 수 있습니다:
+You can assign shortcuts to the following commands in Settings > Hotkeys:
 
-- **Zoom in**: Zoom을 5%씩 증가 (예: 100% → 105% → 110%)
-- **Zoom out**: Zoom을 5%씩 감소 (예: 100% → 95% → 90%)
+- **Zoom in**: Increase Zoom by 5% (e.g., 100% → 105% → 110%)
+- **Zoom out**: Decrease Zoom by 5% (e.g., 100% → 95% → 90%)
 
-**추천 단축키:**
+**Recommended Shortcuts:**
 - Zoom in: `Ctrl/Cmd + =` (Plus)
 - Zoom out: `Ctrl/Cmd + -` (Minus)
 
-## 설정 범위
+## Setting Ranges
 
-- **Zoom**: 50% ~ 200% (기본값: 100%, 5% 단위) - 최소/최대값 커스터마이징 가능
-- **폰트 크기**: 12px ~ 24px (기본값: 16px) - 최소/최대값 커스터마이징 가능
-- **줄 길이**: 300px ~ 자동 (기본값: 700px, Obsidian 기본값과 동일) - 픽셀 단위로 에디터 너비 직접 제어
+- **Zoom**: 50% ~ 200% (default: 100%, 5% increments) - min/max values customizable
+- **Font Size**: 12px ~ 24px (default: 16px) - min/max values customizable
+- **Line Length**: 300px ~ auto (default: 700px, matches Obsidian default) - directly controls editor width in pixels
 
-## 참고사항
+## Notes
 
-- 줄 길이는 Obsidian의 "Readable line length" 옵션이 활성화되어 있을 때만 적용됩니다
-- **줄 길이는 픽셀 단위로 표시**: 에디터 너비를 정확하고 직관적으로 제어할 수 있습니다
-- **줄 길이 최대값은 에디터 너비에 자동으로 맞춰집니다** - 창 크기가 변경되면 슬라이더의 최대값도 자동으로 업데이트됩니다
-- **Zoom 기능**: 폰트 크기와 에디터 너비를 비율대로 함께 조정하여 **레이아웃을 일관되게 유지**합니다
-  - 예: Zoom 150% → 폰트 16px → 24px, 에디터 너비 700px → 1050px
-- **Font Size 레이블**: 팝오버의 Font Size는 **실제 화면에 표시되는 크기**(base × zoom)로 표시됩니다
-- **Font Size 슬라이더**: Zoom 변경 시 슬라이더의 범위(min/max)와 썸 위치가 실시간으로 조정되어 실제 화면 크기와 일치합니다
-  - 예: Zoom 150%일 때 슬라이더 범위는 18px-36px (12px-24px × 1.5)
-- **개별 조정**: Font Size나 Line Length를 개별적으로 조정하면 해당 값만 변경됩니다
-- **개별 복구**: 각 슬라이더 우측의 🔄 아이콘을 클릭하면 해당 값만 기본값으로 복구됩니다
-- **전체 복구**: 설정 탭에서 "Reset to Defaults" 버튼을 누르면 모든 값을 한 번에 초기값으로 복구할 수 있습니다
-- **플러그인 비활성화**: 플러그인을 비활성화하면 모든 설정값이 자동으로 해제되어 Obsidian 기본 설정으로 돌아갑니다
-- **슬라이더 범위 커스터마이징**: Zoom과 Font Size의 최소/최대값을 원하는 대로 설정할 수 있습니다
-- 설정은 자동으로 저장됩니다
+- Line length only applies when Obsidian's "Readable line length" option is enabled
+- **Line length is displayed in pixels**: Provides precise and intuitive control over editor width
+- **Maximum line length automatically adjusts to editor width** - when the window is resized, the slider's maximum value updates automatically
+- **Zoom feature**: Adjusts font size and editor width proportionally to **maintain consistent layout**
+  - Example: 150% Zoom → Font 16px → 24px, Editor width 700px → 1050px
+- **Font Size label**: The Font Size in the popover shows the **actual displayed size** (base × zoom)
+- **Font Size slider**: When Zoom changes, the slider's range (min/max) and thumb position adjust in real-time to match the actual screen size
+  - Example: At 150% Zoom, slider range becomes 18px-36px (12px-24px × 1.5)
+- **Individual adjustment**: Adjusting Font Size or Line Length individually only changes that specific value
+- **Individual reset**: Click the 🔄 icon on the right side of each slider to reset only that value to default
+- **Reset all**: In the settings tab, click "Reset to Defaults" to reset all values to initial settings at once
+- **Disabling the plugin**: When you disable the plugin, all setting values are automatically removed, reverting to Obsidian's default settings
+- **Slider range customization**: You can set the minimum/maximum values for Zoom and Font Size as desired
+- Settings are automatically saved
 
-## 라이선스
+## License
 
 MIT

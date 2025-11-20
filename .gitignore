@@ -29,6 +29,7 @@ main.js
 __mocks__/
 __tests__/
 data.json
+RELEASE_NOTES.md
 
 # Test coverage
 coverage/
