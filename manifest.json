@@ -1,0 +1,10 @@
+{
+	"id": "readable-settings",
+	"name": "Readable Settings",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Quick access to font size and line length settings from the status bar",
+	"author": "wakeyi",
+	"authorUrl": "https://github.com/wakeyi-git",
+	"isDesktopOnly": false
+}
